@@ -1,5 +1,27 @@
 # CHAPTER 0 LLM이 만들어지기까지
 - 0.1 구성 요소
+  - 언어 모델의 원리  
+    - 언어 모델이란 주어진 문자열이 ‘얼마나 자연스럽고 적절한지’를 확률로 나타내는 모델입니다.  
+      - 다음 두 문장을 생각해 봅시다.
+
+        > A cat sat on the mat  
+        > Mat the on sat cat a
+
+        언어 모델은 첫 번째 문장에 더 높은 확률을 부여합니다.
+        
+        <img width="70%"  alt="image" src="https://github.com/user-attachments/assets/a3a81f2f-d674-405a-a67c-40d56ced71fa" />
+
+        **표1 입력으로부터 자동 생성되는 정답 레이블**
+        | 입력 | 정답 레이블 |
+        | --- | --- |
+        | A | cat |
+        | A cat | sat |
+        | A cat sat | on |
+        | A cat sat on | the |
+        | A cat sat on the | mat |
+        |  |  |
+
+        
 - 0.2 LLM의 사전 학습
 - 0.3 LLM의 사후 학습
 
