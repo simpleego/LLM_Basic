@@ -10,7 +10,9 @@
         언어 모델은 첫 번째 문장에 더 높은 확률을 부여합니다.
         
         <img width="70%"  alt="image" src="https://github.com/user-attachments/assets/a3a81f2f-d674-405a-a67c-40d56ced71fa" />
-
+        
+        - 언어모델의 특징은 **텍스트 데이터만으로 학습할 수 있다.**
+         
         **표1 입력으로부터 자동 생성되는 정답 레이블**
         | 입력 | 정답 레이블 |
         | --- | --- |
@@ -19,7 +21,6 @@
         | A cat sat | on |
         | A cat sat on | the |
         | A cat sat on the | mat |
-        |  |  |
 
         
 - 0.2 LLM의 사전 학습
