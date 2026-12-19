@@ -26,7 +26,23 @@
         | A cat sat on | the |
         | A cat sat on the | mat |
 
-        
+    - 토큰화  
+    사람이 쓰는 문장을 모델이 계산할 수 있도록 작은 조각(토큰)으로 나누고, 각 조각을 고유한 정수 ID로 바꾸는 전처리 과정입니다. 현대 LLM은 대부분 자주 쓰이는 표현은 통째로, 희귀한 표현은 조각으로 나누는 서브워드(Subword) 기반 토큰화를 표준으로 씁니다.
+   
+    - 대표적인 토큰화 방법
+   
+      - • 단어 기반 (Word-based)
+      -  • 문자 기반 (Character-based)
+      -  • 바이트 기반 (Byte-level)
+      - • BPE (Byte Pair Encoding)
+      -  • Byte-level BPE
+      - • WordPiece
+      - • Unigram
+      - • SentencePiece
+      - • 형태소 기반 (Morpheme-based)
+이 중 원리나 차이점을 자세히 비교하고 싶은 방식을 알려주시면 그 항목만 짚어서 정리해 드릴게요.
+
+    -  
 - 0.2 LLM의 사전 학습
 - 0.3 LLM의 사후 학습
 
