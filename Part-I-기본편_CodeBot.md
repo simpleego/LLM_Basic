@@ -77,6 +77,11 @@
 
 - 인터넷에서 수집한 텍스트 데이터는 품질을 높이고 위험을 줄이기 위해 여러 단계의 정제 과정을 거칩니다. 예를 들어 연구용으로 공개된 FineWeb 데이터셋<sup>[Penedo et al., 2024]</sup>은 [그림 0-6]과 같은 과정을 차례로 거쳐 만들어집니다.
 
+
+- FineWeb 데이터셋의 전처리 파이프라인
+<img width="70%"  alt="image" src="https://github.com/user-attachments/assets/fea2090e-0408-46e8-aafc-ba1dfddb7789" />
+
+
 - 0.3 LLM의 사후 학습
 
 ---
