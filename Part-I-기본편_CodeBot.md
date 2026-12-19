@@ -46,7 +46,8 @@
     - BPE를 이용한 토큰화 예제
      <img width="70%" alt="image" src="https://github.com/user-attachments/assets/03b6c793-2a3f-44f6-a9df-9513f0df426e" />
 
-     <img width="70%"  alt="image" src="https://github.com/user-attachments/assets/70b4f5b6-f37c-451e-9aa8-cb4059904136" />
+      <img width="70%" alt="image" src="https://github.com/user-attachments/assets/8a634660-5deb-4329-b95b-02e67e44ce4c" />
+
    
 
 - 0.2 LLM의 사전 학습
