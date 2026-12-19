@@ -31,16 +31,15 @@
    
     - 대표적인 토큰화 방법
    
-      - • 단어 기반 (Word-based)
-      -  • 문자 기반 (Character-based)
-      -  • 바이트 기반 (Byte-level)
-      - • BPE (Byte Pair Encoding)
-      -  • Byte-level BPE
-      - • WordPiece
-      - • Unigram
-      - • SentencePiece
-      - • 형태소 기반 (Morpheme-based)
-이 중 원리나 차이점을 자세히 비교하고 싶은 방식을 알려주시면 그 항목만 짚어서 정리해 드릴게요.
+      -  단어 기반 (Word-based)
+      -   문자 기반 (Character-based)
+      -   바이트 기반 (Byte-level)
+      -  BPE (Byte Pair Encoding)
+      -   Byte-level BPE
+      -  WordPiece
+      -  Unigram
+      -  SentencePiece
+      -  형태소 기반 (Morpheme-based)
 
     -  
 - 0.2 LLM의 사전 학습
