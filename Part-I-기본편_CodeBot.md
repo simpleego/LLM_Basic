@@ -58,6 +58,8 @@
 
   ---  
 
+    - [GPT시리즈](https://github.com/simpleego/LLM_Basic/blob/main/GPT%EC%8B%9C%EB%A6%AC%EC%A6%88.md)
+     
 - 0.2 LLM의 사전 학습
 - 0.3 LLM의 사후 학습
 
