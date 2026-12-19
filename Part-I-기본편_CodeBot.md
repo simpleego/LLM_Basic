@@ -60,6 +60,8 @@
 
     - [GPT시리즈](https://github.com/simpleego/LLM_Basic/blob/main/GPT%EC%8B%9C%EB%A6%AC%EC%A6%88.md)
 
+---
+
   <img width="70%"  alt="image" src="https://github.com/user-attachments/assets/dee29484-e6f0-4aba-b542-22fba2fc2207" />
 
 - 0.2 LLM의 사전 학습
