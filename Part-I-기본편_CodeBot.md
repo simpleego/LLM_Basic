@@ -61,8 +61,7 @@
   - [GPT시리즈](https://github.com/simpleego/LLM_Basic/blob/main/GPT%EC%8B%9C%EB%A6%AC%EC%A6%88.md)
 
 ---
-
-  <img width="70%"  alt="image" src="https://github.com/user-attachments/assets/dee29484-e6f0-4aba-b542-22fba2fc2207" />
+  - <img width="70%"  alt="image" src="https://github.com/user-attachments/assets/dee29484-e6f0-4aba-b542-22fba2fc2207" />
 
 - 0.2 LLM의 사전 학습
   - LLM의 학습 과정은 크게 사전 학습과 사후 학습의 두 단계로 나뉩니다.  
