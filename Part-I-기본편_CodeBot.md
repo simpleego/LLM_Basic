@@ -52,7 +52,11 @@
 
      <img width="70%" alt="image" src="https://github.com/user-attachments/assets/8a634660-5deb-4329-b95b-02e67e44ce4c" />
 
-   
+   ---
+
+    <img width="70%"  alt="image" src="https://github.com/user-attachments/assets/2a2416a6-74ab-4359-8a45-a0605d19cb6e" />
+
+  ---  
 
 - 0.2 LLM의 사전 학습
 - 0.3 LLM의 사후 학습
