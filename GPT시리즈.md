@@ -1,7 +1,13 @@
 # GPT 시리즈
 
-2026년 12월 현재 OpenAI의 GPT 시리즈는 초기 언어 모델(GPT-1~3)과 멀티모달·추론 전환기(GPT-4·o 시리즈, GPT-5 시리즈)를 거쳐 최신 플래그십인 GPT-6.3 Astra까지 발전했습니다. [1] (https://openai.com/index/gpt-6-astra/), [2] (https://help.openai.com/en/articles/9624314-model-release-notes), [3] (https://blog.naver.com/design_anab/223843692443)
-현재 라인업은 과거의 mini, nano 접미사 대신 체급별로 Astra(최상위) · Sol(주력) · Terra(균형) · Luna(경량) 명칭을 사용하는 것이 특징입니다. [1] (https://developers.openai.com/api/docs/models/all), [2] (https://www.gpters.org/news/post/gpt-5-6-congjeongri-sol-terra-luna-caiwa-gagyeog-geurigo-culsiil)
+2026년 12월 현재 OpenAI의 GPT 시리즈는 초기 언어 모델(GPT-1~3)과 멀티모달·추론 전환기(GPT-4·o 시리즈, GPT-5 시리즈)를 거쳐 최신 플래그십인 GPT-6.3 Astra까지 발전했습니다.   
+[1] (https://openai.com/index/gpt-6-astra/)   
+[2] (https://help.openai.com/en/articles/9624314-model-release-notes)  
+[3] (https://blog.naver.com/design_anab/223843692443)  
+
+현재 라인업은 과거의 mini, nano 접미사 대신 체급별로 Astra(최상위) · Sol(주력) · Terra(균형) · Luna(경량) 명칭을 사용하는 것이 특징입니다.   
+[1] (https://developers.openai.com/api/docs/models/all)   
+[2] (https://www.gpters.org/news/post/gpt-5-6-congjeongri-sol-terra-luna-caiwa-gagyeog-geurigo-culsiil)
 
 1. 세대별 주요 발전 흐름 
 
