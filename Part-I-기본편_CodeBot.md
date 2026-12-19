@@ -58,7 +58,7 @@
 
   ---  
 
-    - [GPT시리즈](https://github.com/simpleego/LLM_Basic/blob/main/GPT%EC%8B%9C%EB%A6%AC%EC%A6%88.md)
+  - [GPT시리즈](https://github.com/simpleego/LLM_Basic/blob/main/GPT%EC%8B%9C%EB%A6%AC%EC%A6%88.md)
 
 ---
 
