@@ -9,7 +9,7 @@
 [1] (https://developers.openai.com/api/docs/models/all)   
 [2] (https://www.gpters.org/news/post/gpt-5-6-congjeongri-sol-terra-luna-caiwa-gagyeog-geurigo-culsiil)
 
-1. 세대별 주요 발전 흐름 
+# 1. 세대별 주요 발전 흐름 
 
 - 세대	출시 시기	대표 모델	핵심 특징 및 의의
 - 초기 모델	2018 ~ 2020	GPT-1, GPT-2, GPT-3	트랜스포머 기반 자기회귀 생성 및 대규모 파라미터 확장(Few-shot 학습 확립)
@@ -19,9 +19,7 @@
 - 추론·에이전트 통합	2025.08 ~ 2026.07	GPT-5 ~ GPT-5.6	일반 대화와 추론(Thinking) 모델 통합, 자율 에이전트 기능 및 1.05M 컨텍스트 확대
 - 현행 세대 (최신)	2026.09 ~ 2026.12	GPT-6 ~ GPT-6.3	최상위 Astra 등급 신설, 영상의 움직임·소리 직접 인지 및 24시간 이상 연속 작업(Persistent Mode) 지원
 
-1. 세대별 주요 발전 흐름스프레드시트로 내보내기 
-
-2. 현재 주력 라인업 (2026년 12월 기준) 
+# 2. 현재 주력 라인업 (2026년 12월 기준) 
 
 OpenAI API 공식 모델 문서 기준으로 현재 플래그십은 체급에 따라 4가지 모델로 나뉘며, 모두 최대 105만(1.05M) 토큰 컨텍스트와 128K 최대 출력을 지원합니다. [1] (https://developers.openai.com/api/docs/models)
 • GPT-6.3 Astra (gpt-6.3-astra): 2026년 12월 11일 공개된 현존 최고 성능 플래그십 모델입니다. 별도 자막이나 정지 프레임 없이 영상의 움직임과 소리를 직접 이해하며, Codex 및 Responses API에서 24시간 이상 단일 과제를 지속 수행(Persistent Mode)할 수 있습니다.
@@ -33,11 +31,12 @@ OpenAI API 공식 모델 문서 기준으로 현재 플래그십은 체급에 �
 [3] (https://developers.openai.com/api/docs/models/all)    
 [4] (https://www.instagram.com/reel/DhHI2cBBwOG/)  
 [5] (https://hgko-dev.tistory.com/636)  
+
 (참고: 구형 모델인 GPT-4.5, GPT-5, o3 등은 순차적으로 서비스 종료(Retirement)되었거나 종료 절차를 밟고 있으며, 이 외에도 사이버 보안 특화 gpt-6-cyber, 생명과학 연구용 gpt-rosalind-research, 오픈 웨이트 모델 gpt-oss-120b/20b 등이 함께 운영됩니다.)   
 [1] (https://help.openai.com/en/articles/9624314-model-release-notes)   
 [2] (https://developers.openai.com/api/docs/models/all)
 
-3. 한눈에 보는 모델명 변화 
+# 3. 한눈에 보는 모델명 변화 
 
 • 과거 (~GPT-5.5): 기본 모델 + mini / nano (경량화 접미사) + o 시리즈 (추론 분리) 
 • 현재 (GPT-5.6~GPT-6.3): Astra (초고난도) > Sol (플래그십) > Terra (균형) > Luna (경량) [1] (https://developers.openai.com/api/docs/models/all), [2] (https://blog.naver.com/design_anab/223843692443), [3] (https://www.gpters.org/news/post/gpt-5-6-congjeongri-sol-terra-luna-caiwa-gagyeog-geurigo-culsiil) 
