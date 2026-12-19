@@ -26,7 +26,7 @@
         | A cat sat on | the |
         | A cat sat on the | mat |
 
-    - 토큰화  
+  - 토큰화  
     사람이 쓰는 문장을 모델이 계산할 수 있도록 작은 조각(토큰)으로 나누고, 각 조각을 고유한 정수 ID로 바꾸는 전처리 과정입니다. 현대 LLM은 대부분 자주 쓰이는 표현은 통째로, 희귀한 표현은 조각으로 나누는 서브워드(Subword) 기반 토큰화를 표준으로 씁니다.
    
     - 대표적인 토큰화 방법   
@@ -47,7 +47,7 @@
        <img width="70%" alt="image" src="https://github.com/user-attachments/assets/03b6c793-2a3f-44f6-a9df-9513f0df426e" />
    
       
-  - 토큰화  
+- 트랜스포머    
       <img width="70%" alt="image" src="https://github.com/user-attachments/assets/8a634660-5deb-4329-b95b-02e67e44ce4c" />
 
    
