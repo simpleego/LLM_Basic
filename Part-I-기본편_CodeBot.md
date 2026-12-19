@@ -11,6 +11,8 @@
         
         <img width="70%"  alt="image" src="https://github.com/user-attachments/assets/a3a81f2f-d674-405a-a67c-40d56ced71fa" />
         
+        ---
+        
         - 언어모델의 특징은 **텍스트 데이터만으로 학습할 수 있다.**
          
         **표1 입력으로부터 자동 생성되는 정답 레이블**
